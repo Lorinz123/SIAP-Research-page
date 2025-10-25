@@ -1,0 +1,154 @@
+/* --- Hero Section --- */
+.about-hero {
+  background-image: url('../img/droplet.jpg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 80, 180, 0.5);
+}
+
+.about-hero h1 {
+  position: relative;
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  z-index: 2;
+}
+
+/* --- About Info Section --- */
+.about-info {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  background: #fff;
+}
+
+.about-box {
+  background-color: rgba(255,255,255,0.8);
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  backdrop-filter: blur(4px);
+  color: #333;
+}
+
+/* Optional subtle background textures */
+.about-left {
+  background-image: url('images/about-bg1.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.about-right {
+  background-image: url('images/about-bg2.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* --- Mission Section --- */
+.mission {
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+.mission h2 {
+  font-size: 1.8rem;
+  color: #111;
+  margin-bottom: 1.5rem;
+}
+
+.mission-container {
+  
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.mission-box {
+    background-color: #004979;
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  line-height: 1.6;
+  background-size: cover;
+  background-position: center;
+}
+
+.mission-box.box1 {
+  background-image: url('images/mission1.jpg');
+}
+
+.mission-box.box2 {
+  background-image: url('images/mission2.jpg');
+}
+
+/* --- See More --- */
+.see-more {
+  text-align: center;
+  padding: 1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.see-more .dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: #ccc;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+/* --- Landmark --- */
+.landmark {
+  text-align: center;
+  padding: 2rem 1rem 4rem;
+}
+
+.landmark h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+/* Container styling to center the two divs */
+.landmark-photo,
+.landmark-map {
+  width: 90%;
+  max-width: 900px;
+  height: 300px;
+  margin: 0 auto;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}   
+
+/* Top part of the card */
+.landmark-photo {
+  background-image: url('../img/landmark.jpg');
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  margin-bottom: 0;             /* remove the gap */
+}

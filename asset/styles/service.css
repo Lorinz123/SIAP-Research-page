@@ -1,0 +1,199 @@
+/* ========== SERVICES PAGE ========== */
+.services-page {
+  text-align: center;
+  padding: 3rem 1rem 5rem;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* --- Service Cards --- */
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.service-card {
+  width: 300px;
+  border-radius: 15px;
+  padding: 1.5rem;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service1 {
+  background: #0a68c6;
+}
+.service2 {
+  background: #555;
+}
+.service3 {
+  background: #0a68c6;
+}
+
+.service-card .icon {
+  width: 40px;
+  height: 40px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* --- Intro Section --- */
+.intro {
+  max-width: 850px;
+  margin: 2rem auto;
+}
+
+.intro h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.intro p {
+  color: #444;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Divider line */
+.divider {
+  width: 85%;
+  margin: 2rem auto;
+  border: 0;
+  border-top: 1px solid #bbb;
+}
+
+/* --- Pricing Layout --- */
+.pricing-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+  margin: 3rem auto;
+  max-width: 1000px; /* keeps both boxes centered and static */
+  flex-wrap: wrap;
+}
+
+
+/* Left Side (Pricing) */
+.pricing-left {
+  max-width: 420px;
+  text-align: left;
+}
+
+.price-box {
+  background: #0a68c6;
+  color: #fff;
+  border-radius: 15px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.number {
+  background-color: white;
+  color: #0a68c6;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  line-height: 30px;
+}
+
+.price-text h4 {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.price-text p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Note paragraph */
+.note {
+  font-size: 0.9rem;
+  color: #333;
+  margin-top: 1.2rem;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.btn {
+  border: 2px solid #222;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.order-btn {
+  background: #0a68c6;
+  color: white;
+}
+
+.order-btn:hover {
+  background: #094d91;
+}
+
+.contact-btn {
+  background: white;
+  color: #000;
+}
+
+.contact-btn:hover {
+  background: #0a68c6;
+  color: white;
+}
+
+/* --- Right Side (Delivery Info) --- */
+.pricing-right {
+  background: #fff;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  max-width: 320px;
+}
+
+.pricing-right p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.pricing-right h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #222;
+}
